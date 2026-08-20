@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# SO-101 URDF/mesh repo -- cloned separately, not committed (large
+# binary STL files). Re-clone with:
+#   git clone https://github.com/TheRobotStudio/SO-ARM100.git so-arm100-repo
+# and set ROBOT_URDF_PATH in config.py to
+# so-arm100-repo/Simulation/SO101/so101_new_calib.urdf
+so-arm100-repo/
+
+# Secrets
+.env
+
+# Calibration artifacts -- specific to one physical camera/table/arm
+# setup, not portable across rigs. Regenerate via:
+#   python -m calibration.calibrate
+calibration/homography.npy

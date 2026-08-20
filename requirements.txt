@@ -1,0 +1,4 @@
+lerobot[feetech,kinematics]
+opencv-python
+anthropic
+numpy
